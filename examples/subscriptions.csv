@@ -1,0 +1,8 @@
+name,amount,currency,cycle,cycle_days,anchor_date,category,trial_end,last_used,status,auto_renew,notes
+Music streaming,9.99,USD,monthly,,2026-01-15,music,,2026-12-20,active,yes,Used daily
+Cloud storage,119.88,USD,yearly,,2026-03-10,storage,,2026-12-01,active,yes,Family photos
+Video streaming,15.49,USD,monthly,,2026-02-02,video,,2026-08-14,active,yes,Not opened in months
+Gym app,12.00,USD,weekly,,2026-11-03,health,,2026-12-22,active,yes,
+News site,4.99,USD,monthly,,2026-06-28,news,2026-12-30,,active,yes,Free trial converting
+Old VPN,59.88,USD,yearly,,2026-05-19,security,,2026-04-02,active,yes,Replaced by another
+Design tool,20.00,EUR,monthly,,2026-04-05,work,,2026-12-18,active,yes,Billed in euros
